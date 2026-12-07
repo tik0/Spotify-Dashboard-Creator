@@ -1,0 +1,14 @@
+{
+  "provenance": {
+    "kind": "captured",
+    "source": "spotify-reports/spotify-dashboard-20261106T214525.949324Z.log; token HTTP 200 response JSON",
+    "date": "2026-11-06",
+    "notes": "Token replaced with [REDACTED]. No authentication headers retained."
+  },
+  "status": 200,
+  "body": {
+    "access_token": "[REDACTED]",
+    "token_type": "Bearer",
+    "expires_in": 3600
+  }
+}

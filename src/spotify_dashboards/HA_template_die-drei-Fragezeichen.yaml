@@ -1,0 +1,70 @@
+views:
+  - type: sections
+    sections:
+      - type: grid
+        cards:
+          - type: picture
+            image:
+              media_content_id: https://i.scdn.co/image/ab67616d0000e1a309988e9d1da207c3528f53d6
+              media_content_type: ''
+              metadata:
+                navigateIds:
+                  - {}
+                  - media_content_type: ''
+                    media_content_id: __MANUAL_ENTRY__
+            tap_action:
+              action: url
+              url_path: https://open.spotify.com/album/11uIA0NksKWJ2xjjTMvO8x
+            grid_options:
+              columns: 6
+              rows: auto
+            alt_text: 084 - Tatort Skater-Park
+          - type: picture
+            image:
+              media_content_id: https://i.scdn.co/image/ab67616d0000e1a3de5989973990a6622549d517
+              media_content_type: ''
+              metadata:
+                navigateIds:
+                  - {}
+                  - media_content_type: ''
+                    media_content_id: __MANUAL_ENTRY__
+            tap_action:
+              action: url
+              url_path: https://open.spotify.com/album/6FLO3ExDCl0GwkzjCQGq0x
+            grid_options:
+              columns: 6
+              rows: auto
+            alt_text: 093 - Die Geistermühle
+          - type: picture
+            image:
+              media_content_id: https://i.scdn.co/image/ab67616d0000e1a32f37fcdfbd92c11358bf459f
+              media_content_type: ''
+              metadata:
+                navigateIds:
+                  - {}
+                  - media_content_type: ''
+                    media_content_id: __MANUAL_ENTRY__
+            tap_action:
+              action: url
+              url_path: https://open.spotify.com/album/2HPtwODz0Pe0MQtAAdJVd8
+            grid_options:
+              columns: 6
+              rows: auto
+            alt_text: 100 - 100 Stunden
+          - type: picture
+            image:
+              media_content_id: https://i.scdn.co/image/ab67616d0000e1a385b0788eb3fd83168a7c8c71
+              media_content_type: ''
+              metadata:
+                navigateIds:
+                  - {}
+                  - media_content_type: ''
+                    media_content_id: __MANUAL_ENTRY__
+            tap_action:
+              action: url
+              url_path: https://open.spotify.com/album/0BaUryQ0pJ2OOYrMkDsHRS
+            grid_options:
+              columns: 6
+              rows: auto
+            alt_text: 104 - Teuflische Küche
+        column_span: 1

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Spotify Album Collection",
+  "description": "Versioned envelope containing complete Spotify album response objects.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "source", "albums"],
+  "properties": {
+    "contract_version": {
+      "const": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "artist_id",
+        "market",
+        "collected_at",
+        "page_size",
+        "total"
+      ],
+      "properties": {
+        "provider": {
+          "const": "spotify"
+        },
+        "artist_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]{22}$"
+        },
+        "market": {
+          "type": ["string", "null"],
+          "pattern": "^[A-Z]{2}$"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "albums": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "provenance": {
+    "kind": "captured",
+    "source": "spotify-reports/spotify-dashboard-20261106T214525.949324Z.log; artist albums HTTP 200 response JSON",
+    "date": "2026-11-06",
+    "notes": "Complete captured first page, limit 1, total 128. No market fields were returned. No request or authentication headers retained."
+  },
+  "status": 200,
+  "body": {
+    "href": "https://api.spotify.com/v1/artists/0vLsqW05dyLvjuKKftAEGA/albums?offset=0&limit=1&include_groups=album",
+    "limit": 1,
+    "next": "https://api.spotify.com/v1/artists/0vLsqW05dyLvjuKKftAEGA/albums?offset=1&limit=1&include_groups=album",
+    "offset": 0,
+    "previous": null,
+    "total": 128,
+    "items": [
+      {
+        "album_type": "album",
+        "total_tracks": 52,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/4EgSF2O9VeTa03j1DcTw2q"
+        },
+        "href": "https://api.spotify.com/v1/albums/4EgSF2O9VeTa03j1DcTw2q",
+        "id": "4EgSF2O9VeTa03j1DcTw2q",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273cc11d786fb76f20a07421436",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02cc11d786fb76f20a07421436",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851cc11d786fb76f20a07421436",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "Nacht unter W\u00f6lfen / Night among Wolves",
+        "release_date": "2026-10-09",
+        "release_date_precision": "day",
+        "type": "album",
+        "uri": "spotify:album:4EgSF2O9VeTa03j1DcTw2q",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/0vLsqW05dyLvjuKKftAEGA"
+            },
+            "href": "https://api.spotify.com/v1/artists/0vLsqW05dyLvjuKKftAEGA",
+            "id": "0vLsqW05dyLvjuKKftAEGA",
+            "name": "Die drei ??? Kids",
+            "type": "artist",
+            "uri": "spotify:artist:0vLsqW05dyLvjuKKftAEGA"
+          }
+        ]
+      }
+    ]
+  }
+}

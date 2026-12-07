@@ -1,0 +1,61 @@
+{
+  "provenance": {
+    "kind": "synthetic",
+    "source": "Constructed for offline CLI coverage from the Spotify artist-albums response contract and current album-level market requirements.",
+    "date": "2026-11-06",
+    "notes": "Invented catalogue, not live evidence. Covers present, absent and restrictive market fields, cover fallback, and complete pagination."
+  },
+  "pages": [
+    {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "aaaaaaaaaaaaaaaaaaaaaa",
+            "name": "Original Title: 084",
+            "album_type": "album",
+            "release_date": "2025-01-02",
+            "release_date_precision": "day",
+            "available_markets": ["DE"],
+            "images": [{"url": "https://i.scdn.co/image/replay-cover"}]
+          },
+          {
+            "id": "bbbbbbbbbbbbbbbbbbbbbb",
+            "name": "Other market",
+            "album_type": "album",
+            "release_date": "2025",
+            "release_date_precision": "year",
+            "available_markets": ["US"],
+            "images": []
+          }
+        ],
+        "total": 4,
+        "next": "https://api.spotify.com/v1/artists/0vLsqW05dyLvjuKKftAEGA/albums?offset=2&limit=2"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "cccccccccccccccccccccc",
+            "name": "Restricted album",
+            "album_type": "album",
+            "release_date": "2025",
+            "release_date_precision": "year",
+            "restrictions": {"reason": "market"},
+            "images": []
+          },
+          {
+            "id": "dddddddddddddddddddddd",
+            "name": "  Unchanged Title  ",
+            "release_date": "2024-12",
+            "release_date_precision": "month"
+          }
+        ],
+        "total": 4,
+        "next": null
+      }
+    }
+  ]
+}

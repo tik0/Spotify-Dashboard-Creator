@@ -1,0 +1,42 @@
+{
+  "provenance": {
+    "kind": "synthetic",
+    "source": "Constructed from Spotify token error and Web API error shapes for offline regression coverage.",
+    "date": "2026-11-06",
+    "notes": "No matching sanitized captures are available. The HTTP 400 message is invented and is not an explanation of the earlier live failure. Retry-After is invented, not recovered from captured headers."
+  },
+  "cases": [
+    {
+      "endpoint": "token",
+      "status": 400,
+      "body": {"error": "invalid_client", "error_description": "fixture-body-marker: invalid client"}
+    },
+    {
+      "endpoint": "albums",
+      "status": 400,
+      "body": {"error": {"status": 400, "message": "fixture-body-marker: invalid request"}}
+    },
+    {
+      "endpoint": "albums",
+      "status": 401,
+      "body": {"error": {"status": 401, "message": "fixture-body-marker: expired token"}}
+    },
+    {
+      "endpoint": "albums",
+      "status": 403,
+      "body": {"error": {"status": 403, "message": "fixture-body-marker: forbidden"}}
+    },
+    {
+      "endpoint": "albums",
+      "status": 500,
+      "body": {"error": {"status": 500, "message": "fixture-body-marker: service error"}}
+    },
+    {
+      "endpoint": "albums",
+      "status": 429,
+      "headers": {"Retry-After": "1"},
+      "body": {"error": {"status": 429, "message": "fixture-body-marker: too many requests"}},
+      "after_retry": {"items": [], "total": 0, "next": null}
+    }
+  ]
+}

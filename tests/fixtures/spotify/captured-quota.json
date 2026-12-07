@@ -1,0 +1,16 @@
+{
+  "provenance": {
+    "kind": "captured",
+    "source": "spotify-reports/spotify-dashboard-20261106T214525.949324Z.log; artist albums HTTP 429 response JSON",
+    "date": "2026-11-06",
+    "notes": "Body only. Retry-After was not captured with this JSON. Replay without headers tests a missing-header failure, not proof that the live header was absent."
+  },
+  "status": 429,
+  "body": {
+    "error": {
+      "status": 429,
+      "message": "Too many requests",
+      "reason": "QUOTA_EXCEEDED"
+    }
+  }
+}

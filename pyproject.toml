@@ -1,0 +1,71 @@
+[project]
+name = "spotify-dashboards"
+version = "0.2.0"
+description = "Create Home Assistant dashboards from Spotify albums"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "jsonschema>=4.25.0",
+    "loguru>=0.7.3",
+    "pycountry>=26.2.16",
+    "pyyaml>=6.0.3",
+]
+
+[project.scripts]
+spotify-getter = "spotify_dashboards.getter:main"
+ha-dashboard-creator = "spotify_dashboards.creator:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "markdown-it-py>=4.0.0",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.4",
+    "types-jsonschema>=4.26.0.20261006",
+    "types-pycountry>=24.6.0.20251119",
+    "types-PyYAML>=6.0.12",
+]
+
+[tool.mypy]
+python_version = "3.14"
+files = ["src", "scripts"]
+strict = true
+warn_unreachable = true
+disallow_any_unimported = true
+
+[tool.ruff]
+line-length = 80
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E4", "E501", "E7", "E9", "F", "I", "B", "D", "N818", "TID251"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["D"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"fcntl".msg = "Use a portable file API."
+"grp".msg = "Use portable account configuration."
+"msvcrt".msg = "Use a portable terminal API."
+"posix".msg = "Use portable standard-library APIs."
+"pwd".msg = "Use portable account configuration."
+"resource".msg = "Use portable resource checks."
+"termios".msg = "Use a portable terminal API."
+"winreg".msg = "Use portable configuration files."
+"os.fork".msg = "Use portable process APIs."
+"os.uname".msg = "Use platform.uname."
+"os.startfile".msg = "Use a portable application interface."
+"os.getuid".msg = "Use portable account configuration."
+"os.getgid".msg = "Use portable account configuration."
+"os.chown".msg = "Use portable file APIs."
+
+[tool.ruff.format]
+docstring-code-format = true
